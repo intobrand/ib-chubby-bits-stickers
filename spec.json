@@ -1,0 +1,106 @@
+{
+  "name": "ib-chubby-bits-stickers",
+  "display_name": "Chubby Bits Stickers",
+  "count": 50,
+  "series_display_name": "Chubby Bits Stickers",
+  "skill_slug": "ib-chubby-bits-stickers",
+  "version": "1.0.0",
+  "theme_direction": "100% original everyday foods, produce, and cozy lifestyle objects with zero animal characters",
+  "dark_mode_strategy": "Strategy A — Die-Cut Warm White Margin (#FFFFFF) for crisp contrast on both #FFFFFF light and #1E1C1A dark chat bubbles",
+  "canvas": {
+    "static_svg_px": 512,
+    "safe_margin_pct_min": 14,
+    "safe_box": [
+      68,
+      68,
+      444,
+      444
+    ],
+    "animated_export_px": 320,
+    "frames": 12,
+    "fps": 10,
+    "loop_seconds": 1.2
+  },
+  "craft_laws": {
+    "pure_vector_only": true,
+    "zero_filter_tags": true,
+    "zero_embedded_images": true,
+    "zero_evenodd_fill_rule": true,
+    "corner_split_threshold_deg": 28,
+    "round_cap_geometry": "10-segment 100% convex tangent-normal round caps on all breaks, limb ends, and facial strokes",
+    "intentional_line_breaks_pct": [
+      3.5,
+      5.0
+    ],
+    "same_hue_shading_delta_L_max_pct": 9.0,
+    "stubby_limbs_ratio_target": "30% (15/50 stickers, 15-18px rounded stubs)",
+    "floating_fx_policy": "Clean standalone subjects; floating FX forbidden except narrative necessity (#01 Sleepy Croissant Zzz)",
+    "inanimate_zero_face_patch": true,
+    "face_to_body_width_pct": [
+      26,
+      38
+    ],
+    "expression_variety": [
+      "short_bar (• ▬ •)",
+      "three_dot (• ● • / • • •)",
+      "no_mouth_dots (•   •)",
+      "sleepy_closed (︶ • ︶ / — • —)",
+      "tiny_smile (rare, <= 3/50)"
+    ]
+  },
+  "semantic_svg_layers": [
+    "#fx",
+    "#main",
+    "#limbs",
+    "#ears",
+    "#body",
+    "#hat",
+    "#face-a",
+    "#props"
+  ],
+  "palette_tokens": {
+    "charcoal_ink": "#262321",
+    "die_cut_white": "#FFFFFF",
+    "warm_cream": "#FDFBF6",
+    "butter_yellow": "#FCE397",
+    "warm_kraft": "#D9A875",
+    "peach_blush": "#FAD6CC",
+    "peach_shade": "#F1BCB0",
+    "coral_tomato": "#EC6F5E",
+    "cheek_pink": "#F6B4C6",
+    "sage_green": "#9FC088",
+    "sky_pastel": "#BCD8F2",
+    "lavender_mist": "#CFC1E5"
+  },
+  "motion_presets": {
+    "cozy_breath": "Subtle grounded breathing scale (<= 1.6%) with gentle secondary accent sway",
+    "gentle_tilt": "Soft pivot tilt (<= 1.8 deg) with damped face stability",
+    "grounded_sway": "Planted-base horizontal sway with slight squash-and-stretch"
+  },
+  "export_compliance": {
+    "formats": [
+      "webp",
+      "gif",
+      "apng"
+    ],
+    "line_apng_max_kb": 300,
+    "imessage_apng_max_kb": 500,
+    "avg_frame_diff_pct_range": [
+      0.5,
+      4.0
+    ],
+    "min_margin_px": 8,
+    "line_boil_amp": 0.65,
+    "face_boil_dampening": 0.35
+  },
+  "reference_anchors": [
+    "anchors/01-sleepy-croissant.svg",
+    "anchors/03-boba-milk-tea.svg",
+    "anchors/05-strawberry-shortcake.svg",
+    "anchors/07-chubby-radish.svg",
+    "anchors/10-cloud-pillow.svg",
+    "anchors/16-plump-strawberry.svg",
+    "anchors/21-warm-teapot.svg",
+    "anchors/39-cozy-taiyaki.svg"
+  ]
+}
