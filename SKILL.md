@@ -1,15 +1,15 @@
 ---
 name: ib-chubby-bits-stickers
-description: Create and extend pure-vector static and animated stickers in the Chubby Bits Stickers visual system. Use for original kawaii everyday foods, produce, and cozy lifestyle objects featuring warm-white die-cut borders, organic hand-inked charcoal outlines with intentional micro-breaks, same-hue soft shading, minimal deadpan expressions, and grounded restrained micro-motion (<= 1.6% scale breath, <= 1.8 deg tilt).
+description: Create and extend pure-vector static and animated stickers in the Chubby Bits Stickers visual system. Use for original kawaii everyday foods, produce, and cozy lifestyle and seasonal holiday objects featuring warm-white die-cut borders, organic hand-inked charcoal outlines with intentional micro-breaks, same-hue soft shading, minimal deadpan expressions, and grounded restrained micro-motion (<= 1.6% scale breath, <= 1.8 deg tilt).
 ---
 
-# Chubby Bits Stickers (`ib-chubby-bits-stickers` · v1.0.0)
+# Chubby Bits Stickers (`ib-chubby-bits-stickers` · v1.1.0)
 
 A commercial pure-vector sticker style system depicting original everyday foods, produce, pastries, and cozy household objects. Every sticker uses a fixed multi-color vector palette (does not support `currentColor` recoloring) and is built for instant legibility at 128 px chat-bubble scale on both light (`#FFFFFF`) and dark (`#1E1C1A`) messaging backgrounds.
 
 ## 1. Visual DNA & Craft Laws
 
-1. **Subject Domain**: 100% original everyday foods, produce, drinks, pastries, and cozy lifestyle objects. No animal characters.
+1. **Subject Domain**: 100% original everyday foods, produce, drinks, pastries, and cozy lifestyle and seasonal holiday objects. No animal characters.
 2. **Dark-Mode Die-Cut Border (Strategy A)**: Wrap the entire silhouette in a smooth warm-white die-cut margin (`#FFFFFF`) so the sticker reads cleanly on both light and dark chat backgrounds without glowing artifacts.
 3. **Pure Vector Discipline (`512x512` SVG)**:
    - Strict `viewBox="0 0 512 512"` with `>= 14%` safe margin (`safe_box: [68, 68, 444, 444]`).

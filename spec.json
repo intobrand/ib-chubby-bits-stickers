@@ -1,11 +1,11 @@
 {
   "name": "ib-chubby-bits-stickers",
   "display_name": "Chubby Bits Stickers",
-  "count": 50,
+  "count": 60,
   "series_display_name": "Chubby Bits Stickers",
   "skill_slug": "ib-chubby-bits-stickers",
-  "version": "1.0.0",
-  "theme_direction": "100% original everyday foods, produce, and cozy lifestyle objects with zero animal characters",
+  "version": "1.1.0",
+  "theme_direction": "100% original everyday foods, produce, and cozy lifestyle objects with zero animal characters; seasonal holiday foods and cozy objects",
   "dark_mode_strategy": "Strategy A — Die-Cut Warm White Margin (#FFFFFF) for crisp contrast on both #FFFFFF light and #1E1C1A dark chat bubbles",
   "canvas": {
     "static_svg_px": 512,
@@ -33,7 +33,7 @@
       5.0
     ],
     "same_hue_shading_delta_L_max_pct": 9.0,
-    "stubby_limbs_ratio_target": "30% (15/50 stickers, 15-18px rounded stubs)",
+    "stubby_limbs_ratio_target": "30% (15-18px rounded stubs; approximate series target)",
     "floating_fx_policy": "Clean standalone subjects; floating FX forbidden except narrative necessity (#01 Sleepy Croissant Zzz)",
     "inanimate_zero_face_patch": true,
     "face_to_body_width_pct": [
@@ -45,7 +45,7 @@
       "three_dot (• ● • / • • •)",
       "no_mouth_dots (•   •)",
       "sleepy_closed (︶ • ︶ / — • —)",
-      "tiny_smile (rare, <= 3/50)"
+      "tiny_smile (rare, <= 6% of a pack)"
     ]
   },
   "semantic_svg_layers": [

@@ -2,8 +2,8 @@
   "name": "ib-chubby-bits-stickers",
   "collection": "Chubby Bits Stickers",
   "slug": "ib-chubby-bits-stickers",
-  "version": "1.0.0",
-  "count": 50,
+  "version": "1.1.0",
+  "count": 60,
   "color_mode": "fixed",
   "formats": {
     "svg": "512x512 fixed multi-color pure-vector semantic-layered SVG (not currentColor recoloring; zero filters, zero embedded images, zero evenodd)",
@@ -1458,6 +1458,296 @@
         "webp": "0198fdecf654b636810de602916bdbafd23ebe5d64b3b8d6746cd8260f312dfb",
         "gif": "d22968972d5645884efd0f9d3973adaa23485001ca5bbc3a14a95d0eac80b6df",
         "apng": "6333a68a6020aec1420a908283264b118c005e2bd99872bff5f6fef29fd73654"
+      },
+      "line_apng_pass": true,
+      "imessage_pass": true
+    },
+    {
+      "id": "51",
+      "slug": "51-gingerbread-cookie",
+      "title": "Gingerbread Cookie",
+      "name": "Gingerbread Cookie",
+      "category": "bakery",
+      "theme": "bakery",
+      "motion_preset": "grounded_sway",
+      "files": {
+        "svg": "assets/svg/51-gingerbread-cookie.svg",
+        "webp": "assets/webp/51-gingerbread-cookie.webp",
+        "gif": "assets/gif/51-gingerbread-cookie.gif",
+        "apng": "assets/apng/51-gingerbread-cookie.png"
+      },
+      "sizes_bytes": {
+        "svg": 40276,
+        "webp": 113766,
+        "gif": 122783,
+        "apng": 213655
+      },
+      "sha256": {
+        "svg": "75bbf2116e508b6440ee9a474ee1d3875490fbd17f86dabbae45baca55ee7a93",
+        "webp": "8a2bf0b070b6ea9edd54dd32f6d54bb6b34355c7331bf80142f2e640f14a4ae8",
+        "gif": "5d0ce637bf97c4a5a72a912e667bb6fbbad2781f476361f8e4e563a77e4bed1c",
+        "apng": "084799f62ecbffe0271c1f5754d9ebe23f220e0d3ec0043eac62d06a31c99a47"
+      },
+      "line_apng_pass": true,
+      "imessage_pass": true
+    },
+    {
+      "id": "52",
+      "slug": "52-mini-pine-tree",
+      "title": "Mini Pine Tree",
+      "name": "Mini Pine Tree",
+      "category": "lifestyle",
+      "theme": "lifestyle",
+      "motion_preset": "grounded_sway",
+      "files": {
+        "svg": "assets/svg/52-mini-pine-tree.svg",
+        "webp": "assets/webp/52-mini-pine-tree.webp",
+        "gif": "assets/gif/52-mini-pine-tree.gif",
+        "apng": "assets/apng/52-mini-pine-tree.png"
+      },
+      "sizes_bytes": {
+        "svg": 34273,
+        "webp": 97788,
+        "gif": 102904,
+        "apng": 195837
+      },
+      "sha256": {
+        "svg": "3c05d00801a5cdb50bd6c21c8d3bb6336ddb4fd4443614abbb696ff27e9d4a1b",
+        "webp": "46031d44e3c4784deba1a3172649d77bf9976086047c38278d71b25c932acfcd",
+        "gif": "c9e3fe5b42165b846765ce8d23c4f8e2366b3e6aeca7977f46a0587b6236c568",
+        "apng": "969920331cb658050fa4d5d1b0326be2190f3c9f14e3340a0ce111e9723d3063"
+      },
+      "line_apng_pass": true,
+      "imessage_pass": true
+    },
+    {
+      "id": "53",
+      "slug": "53-cozy-hot-cocoa",
+      "title": "Cozy Hot Cocoa",
+      "name": "Cozy Hot Cocoa",
+      "category": "drink",
+      "theme": "drink",
+      "motion_preset": "cozy_breath",
+      "files": {
+        "svg": "assets/svg/53-cozy-hot-cocoa.svg",
+        "webp": "assets/webp/53-cozy-hot-cocoa.webp",
+        "gif": "assets/gif/53-cozy-hot-cocoa.gif",
+        "apng": "assets/apng/53-cozy-hot-cocoa.png"
+      },
+      "sizes_bytes": {
+        "svg": 32104,
+        "webp": 120996,
+        "gif": 131555,
+        "apng": 214610
+      },
+      "sha256": {
+        "svg": "417facbe4902f8158e7f5e2490b7f617226f2450140fa22330b61ab3086533a0",
+        "webp": "13df9c88144ada69a17e68bfb385cd184a29b86c2625636032443c9a894b3c78",
+        "gif": "cfedbbcf5b3a1d65d6a12f56eeea2b6f31d1aabbbd0bd14129681bd8a592cf14",
+        "apng": "340ae59dc7eb087abde576371d9df4f248a96d6a21ed428e8940586f740e9af8"
+      },
+      "line_apng_pass": true,
+      "imessage_pass": true
+    },
+    {
+      "id": "54",
+      "slug": "54-christmas-stocking",
+      "title": "Christmas Stocking",
+      "name": "Christmas Stocking",
+      "category": "lifestyle",
+      "theme": "lifestyle",
+      "motion_preset": "gentle_tilt",
+      "files": {
+        "svg": "assets/svg/54-christmas-stocking.svg",
+        "webp": "assets/webp/54-christmas-stocking.webp",
+        "gif": "assets/gif/54-christmas-stocking.gif",
+        "apng": "assets/apng/54-christmas-stocking.png"
+      },
+      "sizes_bytes": {
+        "svg": 20899,
+        "webp": 97820,
+        "gif": 107805,
+        "apng": 173121
+      },
+      "sha256": {
+        "svg": "37f4b4b6fd63fe86c784f814310aaac7c4ce40e2844747c7b8076c07c82fae06",
+        "webp": "c3d8cad8b625dd97f05f160f21b47582f97cd844241a16b8acbfd9254a6de4a6",
+        "gif": "a6bfe3ca584fe97f94fd1e1b1655c66252658336c4a1da484f319dd3cb638200",
+        "apng": "cfafde0688ad38ecbcc0fab7ae6b7a7086e9392851b68094af2d9eba20e83c84"
+      },
+      "line_apng_pass": true,
+      "imessage_pass": true
+    },
+    {
+      "id": "55",
+      "slug": "55-wrapped-gift-box",
+      "title": "Wrapped Gift Box",
+      "name": "Wrapped Gift Box",
+      "category": "lifestyle",
+      "theme": "lifestyle",
+      "motion_preset": "grounded_sway",
+      "files": {
+        "svg": "assets/svg/55-wrapped-gift-box.svg",
+        "webp": "assets/webp/55-wrapped-gift-box.webp",
+        "gif": "assets/gif/55-wrapped-gift-box.gif",
+        "apng": "assets/apng/55-wrapped-gift-box.png"
+      },
+      "sizes_bytes": {
+        "svg": 31402,
+        "webp": 109848,
+        "gif": 126096,
+        "apng": 200951
+      },
+      "sha256": {
+        "svg": "3114076cfc3f8ab5e3eb9f98873b26116e9bfb5ec4059c707928b139dd70e708",
+        "webp": "360f9bd1f99ab3a54933f48c763349b47492802d24f5ff936154cb94c27dc1d2",
+        "gif": "c8fff0577bdbb1f374421d23bf413134c57575ba9887d4516698aa0f5d749e16",
+        "apng": "41934d9a247c93e51f31c58fc429aaf16e07abe85d898db9bfd5e0207c43f9b3"
+      },
+      "line_apng_pass": true,
+      "imessage_pass": true
+    },
+    {
+      "id": "56",
+      "slug": "56-christmas-pudding",
+      "title": "Christmas Pudding",
+      "name": "Christmas Pudding",
+      "category": "bakery",
+      "theme": "bakery",
+      "motion_preset": "cozy_breath",
+      "files": {
+        "svg": "assets/svg/56-christmas-pudding.svg",
+        "webp": "assets/webp/56-christmas-pudding.webp",
+        "gif": "assets/gif/56-christmas-pudding.gif",
+        "apng": "assets/apng/56-christmas-pudding.png"
+      },
+      "sizes_bytes": {
+        "svg": 35456,
+        "webp": 102320,
+        "gif": 113158,
+        "apng": 187703
+      },
+      "sha256": {
+        "svg": "acde2b611cd83ddb25df836dfde9da76e975446ed418551551e8a44937dfb2d4",
+        "webp": "68bbe90165747d8f8a103a836f58e6b2f0aaf181db02fe06b8e4f20be82ed002",
+        "gif": "f47a40e09a770f51aaa0e1d93fe91a7403a62c06a62b6445cf3a58a9d988c512",
+        "apng": "e93c8464f70554c061acdf3d0492b1d20ac0e6f24da583c6b524316f79837a22"
+      },
+      "line_apng_pass": true,
+      "imessage_pass": true
+    },
+    {
+      "id": "57",
+      "slug": "57-jingle-bell",
+      "title": "Jingle Bell",
+      "name": "Jingle Bell",
+      "category": "lifestyle",
+      "theme": "lifestyle",
+      "motion_preset": "gentle_tilt",
+      "files": {
+        "svg": "assets/svg/57-jingle-bell.svg",
+        "webp": "assets/webp/57-jingle-bell.webp",
+        "gif": "assets/gif/57-jingle-bell.gif",
+        "apng": "assets/apng/57-jingle-bell.png"
+      },
+      "sizes_bytes": {
+        "svg": 29329,
+        "webp": 101450,
+        "gif": 108281,
+        "apng": 178577
+      },
+      "sha256": {
+        "svg": "8fec16c22ded79c902d18f6e6da3e769d260af2a460d53281c5e49d1382b3de6",
+        "webp": "c4756989615d845d9f976f7b8725e732a2fee1761eedfc3576deafd5c3493041",
+        "gif": "02d9bd9e225bb9c36d947457ada7512033f73a03d695567eec4be35868304985",
+        "apng": "c04416380135a64fb5994ae38171a0ad23d2ae0c393f8e801c2f6f8fa9a0bd3e"
+      },
+      "line_apng_pass": true,
+      "imessage_pass": true
+    },
+    {
+      "id": "58",
+      "slug": "58-chubby-snowman",
+      "title": "Chubby Snowman",
+      "name": "Chubby Snowman",
+      "category": "lifestyle",
+      "theme": "lifestyle",
+      "motion_preset": "cozy_breath",
+      "files": {
+        "svg": "assets/svg/58-chubby-snowman.svg",
+        "webp": "assets/webp/58-chubby-snowman.webp",
+        "gif": "assets/gif/58-chubby-snowman.gif",
+        "apng": "assets/apng/58-chubby-snowman.png"
+      },
+      "sizes_bytes": {
+        "svg": 36937,
+        "webp": 110672,
+        "gif": 133983,
+        "apng": 205927
+      },
+      "sha256": {
+        "svg": "a9ddfd88f3a473efe15341da07391898a3aa75d7c173e23b038929bb44b0e59d",
+        "webp": "ae23e52452af6c1b485d2d7db91b5601058702aae453de9ca7ba54a6fa3eec21",
+        "gif": "39707668b4b7ff11e27fcbfd9f393d69051b02ef61cced344a6f98c00689d26a",
+        "apng": "ce93160a881beb04c49234d90caa7598b30c211743408b54299e61fb87a9993f"
+      },
+      "line_apng_pass": true,
+      "imessage_pass": true
+    },
+    {
+      "id": "59",
+      "slug": "59-peppermint-candy",
+      "title": "Peppermint Candy",
+      "name": "Peppermint Candy",
+      "category": "bakery",
+      "theme": "bakery",
+      "motion_preset": "gentle_tilt",
+      "files": {
+        "svg": "assets/svg/59-peppermint-candy.svg",
+        "webp": "assets/webp/59-peppermint-candy.webp",
+        "gif": "assets/gif/59-peppermint-candy.gif",
+        "apng": "assets/apng/59-peppermint-candy.png"
+      },
+      "sizes_bytes": {
+        "svg": 21473,
+        "webp": 97186,
+        "gif": 111748,
+        "apng": 185818
+      },
+      "sha256": {
+        "svg": "5bf6b5d9086ede5cdec87500ea3f9e3a60c6f0e39fb4b0a78684186487bba5b7",
+        "webp": "060d043fcb2ab6518f6aa7e7162a121b9216ef72c75a1462426985ab976bb6f0",
+        "gif": "372cc02d1842486c4f85d4f76248f2d5e69d640ea619e7c43f3f04f8a02f5a5f",
+        "apng": "da7f673d3a105de0f2bc4993ba769f92e1246d72435954bfc288d9d11d49f041"
+      },
+      "line_apng_pass": true,
+      "imessage_pass": true
+    },
+    {
+      "id": "60",
+      "slug": "60-cozy-candle",
+      "title": "Cozy Holiday Candle",
+      "name": "Cozy Holiday Candle",
+      "category": "lifestyle",
+      "theme": "lifestyle",
+      "motion_preset": "cozy_breath",
+      "files": {
+        "svg": "assets/svg/60-cozy-candle.svg",
+        "webp": "assets/webp/60-cozy-candle.webp",
+        "gif": "assets/gif/60-cozy-candle.gif",
+        "apng": "assets/apng/60-cozy-candle.png"
+      },
+      "sizes_bytes": {
+        "svg": 23753,
+        "webp": 88258,
+        "gif": 106868,
+        "apng": 165787
+      },
+      "sha256": {
+        "svg": "e4f506448b680dbcb7029c58978b4cf7d7661e5be8ca5a387263ebbf3ecb6f4f",
+        "webp": "844c1361f2d0ddda44fc05ac6981013663f21c34305f4dfab18ac29a02626269",
+        "gif": "42ddfb11f23a4a8ee680beaa9157ff2abb13b8e187467b1c293b7a5113d0cab1",
+        "apng": "72a164882499f58c1e3ba478290ec33eff2ec5309d25df0f68525a25d2650dce"
       },
       "line_apng_pass": true,
       "imessage_pass": true
