@@ -1,20 +1,17 @@
-# Chubby Bits Stickers — Complete Source Archive (v1.1.0)
+# Chubby Bits Stickers
 
-Full release archive combining all 60 animated Chubby Bits Stickers (SVG, Animated WebP, APNG, and GIF) with the matching Chubby Bits Stickers Style Skill and 8 pure-vector anchor references.
+Product v1.1.0 · 60 designs · [Preview the collection](https://intobrand.design/stickers/chubby-bits-stickers) · [Download all 60 designs](https://intobrand.design/chubby-bits-stickers-assets.zip)
 
-All stickers use fixed multi-color vector palettes and do not support `currentColor` recoloring. Animated exports are sized for common messaging platform technical limits (`<= 300 KB` APNG for LINE compatibility; `<= 500 KB` WebP/GIF/APNG for iMessage compatibility).
+Create a layered 512 × 512 SVG character and plan a short loop. Match the line breaks, contours and facial scale of the eight anchors.
 
-## Included Files
-
-- `assets/svg/`, `assets/webp/`, `assets/apng/`, `assets/gif/` — All 60 stickers across 4 formats (240 files).
-- `assets/manifest.json` & `spec.json` — Complete machine-readable catalog, SHA-256 hashes, and style tokens.
-- `SKILL.md` & `anchors/` — Complete Style Skill specification and 8 pure-vector anchor SVGs.
-- `LICENSE.txt` — intobrand Free Commercial License v1.0.
-
-Browse online: https://intobrand.design/stickers/chubby-bits-stickers
-
-## Install the Skill
+## Install the design skill
 
 ```sh
 npx skills add intobrand/ib-chubby-bits-stickers
 ```
+
+Open [SKILL.md](SKILL.md) with your concept, target size and output folder. The installation includes the [style specification](spec.json) and [indexed resources](skill-resources.json). Download the finished collection separately from intobrand.design.
+
+## License
+
+See [LICENSE.txt](LICENSE.txt) for commercial use and redistribution terms. Showcase banners and editable layouts are excluded.

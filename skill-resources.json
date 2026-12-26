@@ -1,0 +1,91 @@
+{
+  "name": "ib-chubby-bits-stickers",
+  "version": "1.1.0",
+  "scope": "All Skill files except this index, relative to SKILL.md",
+  "files": [
+    {
+      "id": "resource:LICENSE.txt",
+      "path": "LICENSE.txt",
+      "media_type": "text/plain",
+      "bytes": 1109,
+      "sha256": "4bbf5293bb42ee330c9198d152c8dd7beb9e806792096bd7032a86d7fb181b3e"
+    },
+    {
+      "id": "resource:README.md",
+      "path": "README.md",
+      "media_type": "text/markdown",
+      "bytes": 845,
+      "sha256": "89dcf473dea6c62ff3dd38586a109819156c13c0313f4e1d865024ec90c83b55"
+    },
+    {
+      "id": "resource:SKILL.md",
+      "path": "SKILL.md",
+      "media_type": "text/markdown",
+      "bytes": 5692,
+      "sha256": "6becd34b7120ff631c374f100dcae5a59fd197083048fcf2fb2ae0ff654975bb"
+    },
+    {
+      "id": "resource:anchors/01-sleepy-croissant.svg",
+      "path": "anchors/01-sleepy-croissant.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 22704,
+      "sha256": "efa15853f2843baeb725fb38ecb6df2d327bc3586379934b02862b562c82b977"
+    },
+    {
+      "id": "resource:anchors/03-boba-milk-tea.svg",
+      "path": "anchors/03-boba-milk-tea.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 24603,
+      "sha256": "736f030acf28c8f08b933826dbc4093176a3a8686e8645d0d47633ce2a64144a"
+    },
+    {
+      "id": "resource:anchors/05-strawberry-shortcake.svg",
+      "path": "anchors/05-strawberry-shortcake.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 25979,
+      "sha256": "bcf65a84810fe8d0e84c9962a3fbf575736d5ac39ab47abff6643405d9b54eb2"
+    },
+    {
+      "id": "resource:anchors/07-chubby-radish.svg",
+      "path": "anchors/07-chubby-radish.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 27688,
+      "sha256": "7d7f6ae1b4b845a3f73efa00ec91573f4591fb8a791dc86d6ef24495a1589443"
+    },
+    {
+      "id": "resource:anchors/10-cloud-pillow.svg",
+      "path": "anchors/10-cloud-pillow.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 16618,
+      "sha256": "f87c0d450183215ac6b79e9c7ff7ae1d31643beb8140db988bf0d3472b33dd67"
+    },
+    {
+      "id": "resource:anchors/16-plump-strawberry.svg",
+      "path": "anchors/16-plump-strawberry.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 26473,
+      "sha256": "721798c789f87a6519164de5e2cfb437eb7ece34d32ea83d8fbe999db436b685"
+    },
+    {
+      "id": "resource:anchors/21-warm-teapot.svg",
+      "path": "anchors/21-warm-teapot.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 24789,
+      "sha256": "3fb42ad1274058adf5f5eae8db6d91f78eea7dd391fedc2164fee042c986e425"
+    },
+    {
+      "id": "resource:anchors/39-cozy-taiyaki.svg",
+      "path": "anchors/39-cozy-taiyaki.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 18253,
+      "sha256": "9829f4609dc5e6a81a0c677f468b1b4a70a735d44c064c2cae37e9a5913e99e1"
+    },
+    {
+      "id": "resource:spec.json",
+      "path": "spec.json",
+      "media_type": "application/json",
+      "bytes": 3174,
+      "sha256": "60e1d52f0fff42c5ae7aa923b2d15cb5f85e27ddc8adde8e08aef6b94dfe3c2b"
+    }
+  ]
+}
